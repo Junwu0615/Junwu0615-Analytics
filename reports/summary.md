@@ -3,11 +3,11 @@
 | *📐 Metric* | *🧮 Value* |
 |:--|--:|
 | *📁 Total Repositories* | *49* |
-| *⭐ Total Stars* | *75* |
+| *⭐ Total Stars* | *76* |
 | *🍴 Total Forks* | *6* |
-| *📩 Total Commit* | *4789* |
-| *📦 Size ( MB )* | *268.11* |
-| *👀 Total Views* | *4419* |
-| *👤 Total Unique Visitors* | *1921* |
-| *📥 Total Clones* | *12749* |
-| *👤 Total Unique Cloners* | *8082* |
+| *📩 Total Commit* | *4793* |
+| *📦 Size ( MB )* | *268.13* |
+| *👀 Total Views* | *4467* |
+| *👤 Total Unique Visitors* | *1942* |
+| *📥 Total Clones* | *12810* |
+| *👤 Total Unique Cloners* | *8124* |
