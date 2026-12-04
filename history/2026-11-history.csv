@@ -1377,6 +1377,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-29,Ansible-Deploy-To-Edge,1,0,0,0,Python,0,0,0,0
 2026-11-29,CAED,1,0,0,0,Python,0,0,0,0
 2026-11-29,Cloudflare-Dockerization,1,0,1,0,Python,0,0,0,0
+2026-11-29,Crawler-Keywords-And-Use-LineBot,1,0,1,0,Python,0,0,0,0
 2026-11-29,Database-Template,1,0,1,0,Python,0,0,0,0
 2026-11-29,Docker-Registry-Server,1,0,0,0,,0,0,0,0
 2026-11-29,Downloads-YouTube-To-MP3-4,3,0,1,0,Python,3,1,0,0
@@ -1425,6 +1426,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-30,Ansible-Deploy-To-Edge,1,0,0,0,Python,0,0,0,0
 2026-11-30,CAED,1,0,0,0,Python,0,0,0,0
 2026-11-30,Cloudflare-Dockerization,1,0,1,0,Python,0,0,1,1
+2026-11-30,Crawler-Keywords-And-Use-LineBot,1,0,1,0,Python,0,0,0,0
 2026-11-30,Database-Template,1,0,1,0,Python,0,0,1,1
 2026-11-30,Docker-Registry-Server,1,0,0,0,,0,0,0,0
 2026-11-30,Downloads-YouTube-To-MP3-4,3,0,1,0,Python,1,1,2,2
