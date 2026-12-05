@@ -72,6 +72,11 @@ repositories:
     enabled: true
 #    enabled: false
 
+  - name: AI-Driven-SDLC
+    group: Components
+    enabled: true
+#    enabled: false
+
   - name: Airflow-E2E-DevEnv
     group: Components
     enabled: true
