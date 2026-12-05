@@ -10,12 +10,12 @@
         "open_issues": 0,
         "commits_count": 611,
         "default_branch": "main",
-        "language": "Makefile",
-        "size_kb": 59333
+        "language": "HTML",
+        "size_kb": 64536
     },
     "activity": {
         "created_at": "2026-03-20T13:27:21+00:00",
-        "updated_at": "2026-12-05T20:47:38+00:00",
+        "updated_at": "2026-12-05T21:13:01+00:00",
         "pushed_at": "2026-12-05T20:45:28+00:00"
     },
     "traffic": {
@@ -144,5 +144,5 @@
             }
         }
     },
-    "generated_at": "2026-12-05T20:55:39.907027"
+    "generated_at": "2026-12-05T22:46:13.932635"
 }

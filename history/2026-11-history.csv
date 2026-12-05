@@ -1019,7 +1019,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-21,PG-Synapse,1,0,0,0,,0,0,0,0
 2026-11-21,Parsing-Media-From-JVID,13,5,1,0,Python,18,13,2,2
 2026-11-21,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,0,0
-2026-11-21,Platform-Genesis,3,0,0,0,Makefile,0,0,1,1
+2026-11-21,Platform-Genesis,3,0,0,0,HTML,0,0,1,1
 2026-11-21,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,5,2
 2026-11-21,RESTful-API-FastAPI,1,0,1,0,Python,0,0,0,0
 2026-11-21,ROI-Tool,1,0,1,0,Python,0,0,0,0
@@ -1069,7 +1069,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-22,PG-Synapse,1,0,0,0,,0,0,0,0
 2026-11-22,Parsing-Media-From-JVID,13,5,1,0,Python,15,11,1,1
 2026-11-22,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,1,1
-2026-11-22,Platform-Genesis,3,0,0,0,Makefile,0,0,0,0
+2026-11-22,Platform-Genesis,3,0,0,0,HTML,0,0,0,0
 2026-11-22,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,1,1
 2026-11-22,RESTful-API-FastAPI,1,0,1,0,Python,0,0,1,1
 2026-11-22,ROI-Tool,1,0,1,0,Python,0,0,0,0
@@ -1119,7 +1119,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-23,PG-Synapse,1,0,0,0,,0,0,0,0
 2026-11-23,Parsing-Media-From-JVID,13,5,1,0,Python,9,8,2,2
 2026-11-23,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,0,0
-2026-11-23,Platform-Genesis,3,0,0,0,Makefile,0,0,0,0
+2026-11-23,Platform-Genesis,3,0,0,0,HTML,0,0,0,0
 2026-11-23,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,0,0
 2026-11-23,RESTful-API-FastAPI,1,0,1,0,Python,0,0,0,0
 2026-11-23,ROI-Tool,1,0,1,0,Python,0,0,1,1
@@ -1169,7 +1169,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-24,PG-Synapse,1,0,0,0,,0,0,0,0
 2026-11-24,Parsing-Media-From-JVID,13,5,1,0,Python,6,5,2,2
 2026-11-24,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,0,0
-2026-11-24,Platform-Genesis,3,0,0,0,Makefile,2,1,2,1
+2026-11-24,Platform-Genesis,3,0,0,0,HTML,2,1,2,1
 2026-11-24,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,0,0
 2026-11-24,RESTful-API-FastAPI,1,0,1,0,Python,0,0,0,0
 2026-11-24,ROI-Tool,1,0,1,0,Python,0,0,0,0
@@ -1219,7 +1219,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-25,PG-Synapse,1,0,0,0,,3,2,1,1
 2026-11-25,Parsing-Media-From-JVID,13,5,1,0,Python,4,4,3,2
 2026-11-25,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,2,1
-2026-11-25,Platform-Genesis,3,0,0,0,Makefile,1,1,6,5
+2026-11-25,Platform-Genesis,3,0,0,0,HTML,1,1,6,5
 2026-11-25,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,0,0
 2026-11-25,RESTful-API-FastAPI,1,0,1,0,Python,0,0,0,0
 2026-11-25,ROI-Tool,1,0,1,0,Python,0,0,0,0
@@ -1269,7 +1269,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-26,PG-Synapse,1,0,0,0,,0,0,1,1
 2026-11-26,Parsing-Media-From-JVID,13,5,1,0,Python,15,5,1,1
 2026-11-26,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,0,0
-2026-11-26,Platform-Genesis,3,0,0,0,Makefile,3,3,1,1
+2026-11-26,Platform-Genesis,3,0,0,0,HTML,3,3,1,1
 2026-11-26,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,1,1
 2026-11-26,RESTful-API-FastAPI,1,0,1,0,Python,0,0,0,0
 2026-11-26,ROI-Tool,1,0,1,0,Python,0,0,0,0
@@ -1319,7 +1319,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-27,PG-Synapse,1,0,0,0,,0,0,0,0
 2026-11-27,Parsing-Media-From-JVID,13,5,1,0,Python,18,11,0,0
 2026-11-27,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,0,0
-2026-11-27,Platform-Genesis,3,0,0,0,Makefile,0,0,1,1
+2026-11-27,Platform-Genesis,3,0,0,0,HTML,0,0,1,1
 2026-11-27,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,0,0
 2026-11-27,RESTful-API-FastAPI,1,0,1,0,Python,0,0,0,0
 2026-11-27,ROI-Tool,1,0,1,0,Python,0,0,0,0
@@ -1369,7 +1369,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-28,PG-Synapse,1,0,0,0,,0,0,1,1
 2026-11-28,Parsing-Media-From-JVID,13,5,1,0,Python,11,11,0,0
 2026-11-28,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,0,0
-2026-11-28,Platform-Genesis,3,0,0,0,Makefile,0,0,2,1
+2026-11-28,Platform-Genesis,3,0,0,0,HTML,0,0,2,1
 2026-11-28,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,0,0
 2026-11-28,RESTful-API-FastAPI,1,0,1,0,Python,0,0,0,0
 2026-11-28,ROI-Tool,1,0,1,0,Python,0,0,0,0
@@ -1419,7 +1419,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-29,PG-Synapse,1,0,0,0,,0,0,2,1
 2026-11-29,Parsing-Media-From-JVID,13,5,1,0,Python,12,9,0,0
 2026-11-29,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,0,0
-2026-11-29,Platform-Genesis,3,0,0,0,Makefile,0,0,0,0
+2026-11-29,Platform-Genesis,3,0,0,0,HTML,0,0,0,0
 2026-11-29,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,0,0
 2026-11-29,RESTful-API-FastAPI,1,0,1,0,Python,0,0,0,0
 2026-11-29,ROI-Tool,1,0,1,0,Python,0,0,0,0
@@ -1469,7 +1469,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-11-30,PG-Synapse,1,0,0,0,,0,0,0,0
 2026-11-30,Parsing-Media-From-JVID,13,5,1,0,Python,8,8,0,0
 2026-11-30,Parsing-Media-From-PornHub,3,1,1,0,Python,0,0,0,0
-2026-11-30,Platform-Genesis,3,0,0,0,Makefile,2,1,0,0
+2026-11-30,Platform-Genesis,3,0,0,0,HTML,2,1,0,0
 2026-11-30,RAG-With-LangChain-And-FAISS,1,0,1,0,Jupyter Notebook,0,0,0,0
 2026-11-30,RESTful-API-FastAPI,1,0,1,0,Python,0,0,0,0
 2026-11-30,ROI-Tool,1,0,1,0,Python,0,0,0,0
