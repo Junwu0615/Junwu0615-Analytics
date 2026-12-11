@@ -20,13 +20,9 @@
     },
     "traffic": {
         "views": {
-            "count": 6,
+            "count": 8,
             "uniques": 4,
             "daily": {
-                "2026-11-25": {
-                    "count": 0,
-                    "uniques": 0
-                },
                 "2026-11-26": {
                     "count": 0,
                     "uniques": 0
@@ -78,17 +74,17 @@
                 "2026-12-08": {
                     "count": 2,
                     "uniques": 1
+                },
+                "2026-12-09": {
+                    "count": 2,
+                    "uniques": 1
                 }
             }
         },
         "clones": {
-            "count": 13,
-            "uniques": 12,
+            "count": 12,
+            "uniques": 11,
             "daily": {
-                "2026-11-25": {
-                    "count": 1,
-                    "uniques": 1
-                },
                 "2026-11-26": {
                     "count": 0,
                     "uniques": 0
@@ -140,9 +136,13 @@
                 "2026-12-08": {
                     "count": 0,
                     "uniques": 0
+                },
+                "2026-12-09": {
+                    "count": 0,
+                    "uniques": 0
                 }
             }
         }
     },
-    "generated_at": "2026-12-10T06:23:45.706979"
+    "generated_at": "2026-12-11T08:10:39.509155"
 }
