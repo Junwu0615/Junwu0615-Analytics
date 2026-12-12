@@ -20,21 +20,9 @@
     },
     "traffic": {
         "views": {
-            "count": 4,
-            "uniques": 4,
+            "count": 6,
+            "uniques": 6,
             "daily": {
-                "2026-11-25": {
-                    "count": 0,
-                    "uniques": 0
-                },
-                "2026-11-26": {
-                    "count": 0,
-                    "uniques": 0
-                },
-                "2026-11-27": {
-                    "count": 0,
-                    "uniques": 0
-                },
                 "2026-11-28": {
                     "count": 0,
                     "uniques": 0
@@ -78,25 +66,25 @@
                 "2026-12-08": {
                     "count": 0,
                     "uniques": 0
+                },
+                "2026-12-09": {
+                    "count": 0,
+                    "uniques": 0
+                },
+                "2026-12-10": {
+                    "count": 0,
+                    "uniques": 0
+                },
+                "2026-12-11": {
+                    "count": 2,
+                    "uniques": 2
                 }
             }
         },
         "clones": {
-            "count": 4,
+            "count": 3,
             "uniques": 3,
             "daily": {
-                "2026-11-25": {
-                    "count": 2,
-                    "uniques": 1
-                },
-                "2026-11-26": {
-                    "count": 0,
-                    "uniques": 0
-                },
-                "2026-11-27": {
-                    "count": 0,
-                    "uniques": 0
-                },
                 "2026-11-28": {
                     "count": 0,
                     "uniques": 0
@@ -138,11 +126,23 @@
                     "uniques": 1
                 },
                 "2026-12-08": {
+                    "count": 0,
+                    "uniques": 0
+                },
+                "2026-12-09": {
+                    "count": 0,
+                    "uniques": 0
+                },
+                "2026-12-10": {
+                    "count": 1,
+                    "uniques": 1
+                },
+                "2026-12-11": {
                     "count": 0,
                     "uniques": 0
                 }
             }
         }
     },
-    "generated_at": "2026-12-11T08:11:38.066545"
+    "generated_at": "2026-12-12T08:23:21.711071"
 }
