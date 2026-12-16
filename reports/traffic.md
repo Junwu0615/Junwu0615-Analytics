@@ -4,11 +4,11 @@
 |:--|--:|--:|--:|--:|
 | _**[Activity-Tracker](https://github.com/Junwu0615/Activity-Tracker)**_ | *1* | *1* | *4* | *3* |
 | _**[AI-Driven-SDLC](https://github.com/Junwu0615/AI-Driven-SDLC)**_ | *301* | *5* | *284* | *136* |
-| _**[Airflow-E2E-DevEnv](https://github.com/Junwu0615/Airflow-E2E-DevEnv)**_ | *2* | *2* | *11* | *10* |
+| _**[Airflow-E2E-DevEnv](https://github.com/Junwu0615/Airflow-E2E-DevEnv)**_ | *3* | *3* | *11* | *10* |
 | _**[Airflow-Template](https://github.com/Junwu0615/Airflow-Template)**_ | *2* | *2* | *7* | *7* |
-| _**[Ansible-Deploy-To-Edge](https://github.com/Junwu0615/Ansible-Deploy-To-Edge)**_ | *2* | *2* | *5* | *5* |
-| _**[CAED](https://github.com/Junwu0615/CAED)**_ | *10* | *6* | *657* | *13* |
-| _**[Cloudflare-Dockeriz...](https://github.com/Junwu0615/Cloudflare-Dockerization)**_ | *0* | *0* | *6* | *6* |
+| _**[Ansible-Deploy-To-Edge](https://github.com/Junwu0615/Ansible-Deploy-To-Edge)**_ | *2* | *2* | *6* | *6* |
+| _**[CAED](https://github.com/Junwu0615/CAED)**_ | *9* | *5* | *656* | *12* |
+| _**[Cloudflare-Dockeriz...](https://github.com/Junwu0615/Cloudflare-Dockerization)**_ | *1* | *1* | *5* | *5* |
 | _**[Crawler-Keywords-An...](https://github.com/Junwu0615/Crawler-Keywords-And-Use-LineBot)**_ | *2* | *2* | *8* | *8* |
 | _**[Database-Template](https://github.com/Junwu0615/Database-Template)**_ | *6* | *6* | *8* | *7* |
 | _**[Docker-Registry-Server](https://github.com/Junwu0615/Docker-Registry-Server)**_ | *1* | *1* | *6* | *6* |
@@ -20,26 +20,26 @@
 | _**[Junwu0615-Analytics](https://github.com/Junwu0615/Junwu0615-Analytics)**_ | *16* | *2* | *151* | *75* |
 | _**[Junwu0615.github.io](https://github.com/Junwu0615/Junwu0615.github.io)**_ | *125* | *2* | *112* | *51* |
 | _**[Latency-Throughput-...](https://github.com/Junwu0615/Latency-Throughput-Simulation-Test)**_ | *0* | *0* | *8* | *7* |
-| _**[LCII-Rec-Model](https://github.com/Junwu0615/LCII-Rec-Model)**_ | *2* | *1* | *10* | *8* |
-| _**[LeetCode-Practice-R...](https://github.com/Junwu0615/LeetCode-Practice-Record)**_ | *1* | *1* | *10* | *9* |
+| _**[LCII-Rec-Model](https://github.com/Junwu0615/LCII-Rec-Model)**_ | *3* | *1* | *9* | *7* |
+| _**[LeetCode-Practice-R...](https://github.com/Junwu0615/LeetCode-Practice-Record)**_ | *1* | *1* | *11* | *10* |
 | _**[LeetCode-Record-Sha...](https://github.com/Junwu0615/LeetCode-Record-Sharing-Method)**_ | *1* | *1* | *3* | *3* |
 | _**[My-English-Learning...](https://github.com/Junwu0615/My-English-Learning-Journey)**_ | *0* | *0* | *3* | *3* |
 | _**[My-Win-Apps](https://github.com/Junwu0615/My-Win-Apps)**_ | *9* | *4* | *7* | *6* |
 | _**[NGROK-Dockerization](https://github.com/Junwu0615/NGROK-Dockerization)**_ | *0* | *0* | *4* | *4* |
 | _**[NVDA-Price-Stock-Pr...](https://github.com/Junwu0615/NVDA-Price-Stock-Prediction)**_ | *3* | *3* | *6* | *6* |
 | _**[One-Click-Database-...](https://github.com/Junwu0615/One-Click-Database-Deployment)**_ | *1* | *1* | *5* | *5* |
-| _**[Other](https://github.com/Junwu0615/Other)**_ | *0* | *0* | *10* | *9* |
+| _**[Other](https://github.com/Junwu0615/Other)**_ | *0* | *0* | *9* | *9* |
 | _**[Parsing-Media-From-...](https://github.com/Junwu0615/Parsing-Media-From-JVID)**_ | *223* | *127* | *41* | *36* |
-| _**[Parsing-Media-From-...](https://github.com/Junwu0615/Parsing-Media-From-PornHub)**_ | *6* | *6* | *6* | *6* |
-| _**[PC-Activity-Tracker](https://github.com/Junwu0615/PC-Activity-Tracker)**_ | *1* | *1* | *169* | *80* |
+| _**[Parsing-Media-From-...](https://github.com/Junwu0615/Parsing-Media-From-PornHub)**_ | *6* | *6* | *9* | *9* |
+| _**[PC-Activity-Tracker](https://github.com/Junwu0615/PC-Activity-Tracker)**_ | *1* | *1* | *180* | *83* |
 | _**[PC-Bot-With-GenAI](https://github.com/Junwu0615/PC-Bot-With-GenAI)**_ | *9* | *6* | *22* | *16* |
-| _**[PG-Airflow-DAGs](https://github.com/Junwu0615/PG-Airflow-DAGs)**_ | *4* | *2* | *5* | *5* |
-| _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *5* | *3* | *148* | *75* |
+| _**[PG-Airflow-DAGs](https://github.com/Junwu0615/PG-Airflow-DAGs)**_ | *4* | *2* | *4* | *4* |
+| _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *5* | *3* | *154* | *78* |
 | _**[PG-APP-Core](https://github.com/Junwu0615/PG-APP-Core)**_ | *4* | *2* | *4* | *4* |
 | _**[PG-Core](https://github.com/Junwu0615/PG-Core)**_ | *9* | *3* | *5* | *5* |
 | _**[PG-Cortex](https://github.com/Junwu0615/PG-Cortex)**_ | *3* | *1* | *3* | *3* |
 | _**[PG-Edge-Container](https://github.com/Junwu0615/PG-Edge-Container)**_ | *4* | *1* | *3* | *3* |
-| _**[PG-Infrastructure](https://github.com/Junwu0615/PG-Infrastructure)**_ | *22* | *3* | *7* | *7* |
+| _**[PG-Infrastructure](https://github.com/Junwu0615/PG-Infrastructure)**_ | *24* | *2* | *8* | *8* |
 | _**[PG-Sentinel](https://github.com/Junwu0615/PG-Sentinel)**_ | *3* | *1* | *5* | *5* |
 | _**[PG-Shared-Lib](https://github.com/Junwu0615/PG-Shared-Lib)**_ | *3* | *1* | *6* | *5* |
 | _**[PG-Synapse](https://github.com/Junwu0615/PG-Synapse)**_ | *3* | *1* | *5* | *5* |
@@ -50,10 +50,10 @@
 | _**[The-First-PHP-Login...](https://github.com/Junwu0615/The-First-PHP-Login-System)**_ | *7* | *7* | *4* | *4* |
 | _**[Using-Streamlit-Cre...](https://github.com/Junwu0615/Using-Streamlit-Create-Dashboard)**_ | *3* | *3* | *9* | *8* |
 | _**[Web-Crawler-Downloa...](https://github.com/Junwu0615/Web-Crawler-Download-Img)**_ | *0* | *0* | *6* | *6* |
-| _**[Web-Crawler-FamilyM...](https://github.com/Junwu0615/Web-Crawler-FamilyMart-Shop)**_ | *1* | *1* | *10* | *9* |
+| _**[Web-Crawler-FamilyM...](https://github.com/Junwu0615/Web-Crawler-FamilyMart-Shop)**_ | *1* | *1* | *5* | *5* |
 | _**[Web-Crawler-News](https://github.com/Junwu0615/Web-Crawler-News)**_ | *1* | *1* | *5* | *5* |
 - ### *Summary*
-  - *👀 Views :　1120*
+  - *👀 Views :　1124*
   - *👤 Unique Visitors :　256*
-  - *📥 Clones :　2271*
-  - *👤 Unique Cloners :　941*
+  - *📥 Clones :　2284*
+  - *👤 Unique Cloners :　945*
